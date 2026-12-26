@@ -15,7 +15,9 @@ The same content is also available as an Excel workbook: [Dutch_Grammar.xlsx](Du
 
 ## How each topic is built
 
-Each topic has six parts:
+Each topic starts with **🃏 flash cards** made from that topic: its examples, new words, common mistakes and practice exercises. Tap a card to turn it over; 🔊 plays the Dutch, and you can choose Dutch → English or English → Dutch, shuffle, and practise again the cards you missed. On a phone you can swipe between cards.
+
+After the flash cards come six parts:
 
 1. **English first:** the grammar idea explained in plain English.
 2. **The Dutch rule:** step by step, with tables.
@@ -58,6 +60,7 @@ The lessons live in `_build/content/` (one Python file per topic). `_build/build
 ```bash
 python3 _build/build.py            # workbook + audio + HTML
 python3 _build/build.py --no-audio # skip the sound files
+python3 _build/add_flashcards.py   # put the flash-card decks at the top of every topic
 ```
 
 > **Note:** some features were added straight into the HTML files and are not yet in the build scripts: the Amharic pronunciation lines, the mobile layout, the extra sound columns in topic 1 (vowel combinations and consonants), and the `index.html` name for Level A. Running the build will overwrite them.
